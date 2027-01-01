@@ -1,6 +1,6 @@
 # Companies hiring Rust developers in the US and Canada
 
-**On Jan 1, 2027, this page has 108 open jobs at 67 companies, posted since Nov 18, whose ads name Rust in the title or in a sentence of its own.** [53 build in Rust or ask for it](#they-build-in-rust-or-ask-for-it), [55 prefer it or call it a plus](#rust-is-preferred-or-a-plus). 86 state the pay, 19 are remote.
+**On Jan 1, 2027, this page has 110 open jobs at 69 companies, posted since Nov 18, whose ads name Rust in the title or in a sentence of its own.** [54 build in Rust or ask for it](#they-build-in-rust-or-ask-for-it), [56 prefer it or call it a plus](#rust-is-preferred-or-a-plus). 88 state the pay, 19 are remote.
 
 Each row quotes the ad's own sentence, so you can see which is which. Ads that only list Rust among other languages are not here, and neither are internships and first jobs.
 
@@ -8,7 +8,7 @@ This page is kept by [RoleWeek](https://roleweek.com/?utm_source=github), our fr
 
 ## They build in Rust or ask for it
 
-53 jobs at 36 companies, newest first.
+54 jobs at 37 companies, newest first.
 
 | Company and job | What the ad says about Rust | Pay | Location | Posted |
 | --- | --- | --- | --- | --- |
@@ -65,14 +65,16 @@ This page is kept by [RoleWeek](https://roleweek.com/?utm_source=github), our fr
 | **Scribd** · [Senior Software Engineer, Core Infrastructure](https://roleweek.com/job/senior-software-engineer-core-infrastructure-scribd-seattle-108f966b/?utm_source=github) · [Apply](https://jobs.ashbyhq.com/ScribdInc/22c1d410-2522-4e48-8a49-e1623dcae46f/application) | *What you will do:* Design, build, and operate features in the Content Library's core Rust services (transactional storage, transform coordination, and low-latency retrieval paths) at the scale of hundreds of billions of objects. | $124K–$235K/yr | Seattle, San Francisco +9 (remote) | Nov 20 |
 | **Amazon** · [Sr Software Development Engineer, Piezo](https://roleweek.com/job/sr-software-development-engineer-piezo-amazon-seattle-d0120251/?utm_source=github) · [Apply](https://www.amazon.jobs/en/jobs/10609453/sr-software-development-engineer-piezo) | You’ll design and implement complex systems using Rust, PKI, formal verification, and distributed systems that strengthen customer data protection while maintaining operational efficiency at scale. | $168.1K–$227.4K/yr | Seattle, WA | Nov 19 |
 | **Cloudflare** · [Systems Engineer, Data Loss Prevention](https://roleweek.com/job/systems-engineer-data-loss-prevention-cloudflare-austin-4d59fe5b/?utm_source=github) · [Apply](https://boards.greenhouse.io/cloudflare/jobs/8386246?gh_jid=8386246#application-form) | *What you’ll do:* You’ll contribute to the design and implementation of a Rust codebase that is deployed across Cloudflare’s entire edge fleet, and in Kubernetes clusters in our core datacenters. |  | Austin, London | Nov 18 |
+| **Okta** · [Staff Software Engineer](https://roleweek.com/job/staff-software-engineer-okta-washington-dc-968d92ad/?utm_source=github) · [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8359871) | *The Opportunity:* The engine is written in Rust and runs on Kubernetes. | $180K–$247K/yr | Toronto; Washington, DC | Nov 18 |
 
 ## Rust is preferred or a plus
 
-55 jobs at 36 companies, newest first.
+56 jobs at 37 companies, newest first.
 
 | Company and job | What the ad says about Rust | Pay | Location | Posted |
 | --- | --- | --- | --- | --- |
 | **Amazon** · [Sr. Software Development Engineer, Leo Autopilot](https://roleweek.com/job/sr-software-development-engineer-leo-autopilot-amazon-austin-11991865/?utm_source=github) · [Apply](https://www.amazon.jobs/en/jobs/10640393/sr-software-development-engineer-leo-autopilot) | *Key job responsibilities:* Rust is bonus | $168.1K–$227.4K/yr | Austin, TX | Dec 31 |
+| **Endurance Energy** · [Senior/Principal Software Engineer - Full Stack](https://roleweek.com/job/senior-principal-software-engineer-full-stack-endurance-energy-seattle-0c58a7df/?utm_source=github) · [Apply](https://jobs.ashbyhq.com/endurance-energy/f8b3d108-da6f-4a91-ab44-af941793ada2/application) | *Preferred Skills:* Familiarity with Rust and Nix. | $200K–$250K/yr | Seattle, WA | Dec 31 |
 | **NODA AI** · [Senior Autonomy Engineer](https://roleweek.com/job/senior-autonomy-engineer-noda-ai-austin-6a3954f5/?utm_source=github) · [Apply](https://jobs.ashbyhq.com/noda-ai/f6815f91-dca0-4fcc-934f-111af6ede450/application) | *Preferred Qualifications:* Proficiency in Rust for systems-level/real-time autonomy development |  | Austin | Dec 31 |
 | **St. Jude** · [Senior Manager-Software Engineer](https://roleweek.com/job/senior-manager-software-engineer-st-jude-elsewhere-4ffd12c6/?utm_source=github) · [Apply](https://talent.stjude.org/careers/JobDetail/Senior-Manager-Software-Engineer-JR8198/5912) | *Preferred Qualifications:* Experience with Rust or other systems programming languages, algorithm optimization, profiling, testing, and software performance engineering. | $125.8K–$238.2K/yr | Memphis, TN | Dec 24 |
 | **Overview Energy** · [Principal Embedded Systems Engineer](https://roleweek.com/job/principal-embedded-systems-engineer-overview-energy-washington-dc-bd4e6368/?utm_source=github) · [Apply](https://jobs.ashbyhq.com/overviewenergy/9e4ef022-abc5-47a9-8977-5f88336ed5ae/application) | *We Have a Strong Preference For:* Production Rust experience, especially in embedded or no\_std environments. | $180K–$230K/yr | Ashburn | Dec 23 |
