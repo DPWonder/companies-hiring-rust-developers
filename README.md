@@ -1,6 +1,6 @@
 # Companies hiring Rust developers in the US and Canada
 
-**On Dec 31, 2026, this page has 110 open jobs at 68 companies, posted since Nov 18, whose ads name Rust in the title or in a sentence of its own.** [55 build in Rust or ask for it](#they-build-in-rust-or-ask-for-it), [55 prefer it or call it a plus](#rust-is-preferred-or-a-plus). 89 state the pay, 21 are remote.
+**On Dec 31, 2026, this page has 112 open jobs at 69 companies, posted since Nov 18, whose ads name Rust in the title or in a sentence of its own.** [55 build in Rust or ask for it](#they-build-in-rust-or-ask-for-it), [57 prefer it or call it a plus](#rust-is-preferred-or-a-plus). 90 state the pay, 21 are remote.
 
 Each row quotes the ad's own sentence, so you can see which is which. Ads that only list Rust among other languages are not here, and neither are internships and first jobs.
 
@@ -70,10 +70,12 @@ This page is kept by [RoleWeek](https://roleweek.com/?utm_source=github), our fr
 
 ## Rust is preferred or a plus
 
-55 jobs at 37 companies, newest first.
+57 jobs at 38 companies, newest first.
 
 | Company and job | What the ad says about Rust | Pay | Location | Posted |
 | --- | --- | --- | --- | --- |
+| **Amazon** · [Sr. Software Development Engineer, Leo Autopilot](https://roleweek.com/job/sr-software-development-engineer-leo-autopilot-amazon-austin-11991865/?utm_source=github) · [Apply](https://www.amazon.jobs/en/jobs/10640393/sr-software-development-engineer-leo-autopilot) | *Key job responsibilities:* Rust is bonus | $168.1K–$227.4K/yr | Austin, TX | Dec 31 |
+| **NODA AI** · [Senior Autonomy Engineer](https://roleweek.com/job/senior-autonomy-engineer-noda-ai-austin-6a3954f5/?utm_source=github) · [Apply](https://jobs.ashbyhq.com/noda-ai/f6815f91-dca0-4fcc-934f-111af6ede450/application) | *Preferred Qualifications:* Proficiency in Rust for systems-level/real-time autonomy development |  | Austin | Dec 31 |
 | **St. Jude Children’s Research Hospital** · [Senior Manager-Software Engineer](https://roleweek.com/job/senior-manager-software-engineer-st-jude-childrens-research-hospital-elsewhere-a74f55a2/?utm_source=github) · [Apply](https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/Senior-Manager-Software-Engineer_JR8198-1/apply) | *Preferred Qualifications:* Experience with Rust or other systems programming languages, algorithm optimization, profiling, testing, and software performance engineering. | $125.8K–$238.2K/yr | Memphis, TN | Dec 28 |
 | **Overview Energy** · [Principal Embedded Systems Engineer](https://roleweek.com/job/principal-embedded-systems-engineer-overview-energy-washington-dc-bd4e6368/?utm_source=github) · [Apply](https://jobs.ashbyhq.com/overviewenergy/9e4ef022-abc5-47a9-8977-5f88336ed5ae/application) | *We Have a Strong Preference For:* Production Rust experience, especially in embedded or no\_std environments. | $180K–$230K/yr | Ashburn | Dec 23 |
 | **Anduril** · [Senior Robotics Software Engineer](https://roleweek.com/job/senior-robotics-software-engineer-anduril-boston-9e8ffef7/?utm_source=github) · [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5335093007?gh_jid=5335093007#application-form) | *Nice to have:* Experience with Rust for high-performance, safety-critical software. | $191K–$253K/yr | Waltham, MA | Dec 22 |
